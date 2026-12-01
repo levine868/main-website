@@ -19,7 +19,7 @@ export default function Brands() {
 
             <BrandCard
                 title="Lev Transit"
-                description="Our Roblox: Croydon custom companyt"
+                description="Our Roblox: Croydon custom company"
                 src="/logo_circle.png"
                 alt="Lev Transit Image"
                 href="https://transit.lev868.dynv6.net"
@@ -53,7 +53,7 @@ export default function Brands() {
 
             <BrandCard
                 title="HeadQR"
-                description="Helping develop each other's products."
+                description="Helping develop each other's products"
                 src="/headqr.jpg"
                 alt="HeadQR Image"
                 href="https://headqr.pages.dev/"
