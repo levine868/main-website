@@ -50,6 +50,14 @@ export default function Brands() {
                 alt="TurquoiseTNT Image"
                 href="https://turquoisetnt.one"
             ></BrandCard>
+
+            <BrandCard
+                title="HeadQR"
+                description="Helping develop each other's products."
+                src="/headqr.jpg"
+                alt="HeadQR Image"
+                href="https://headqr.pages.dev/"
+            ></BrandCard>
         </main>
     );
 }
